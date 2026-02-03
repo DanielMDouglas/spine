@@ -44,7 +44,7 @@ class SaveAna(AnaBase):
     ):
         """Initialize the CSV logging class.
 
-        If any of the `fragments`, `particles` or `interactions` are specified
+        If any of `fragment`, `particle` or `interaction` are specified
         as lists of strings, it will be used to restrict the list of
         object attributes which get stored to CSV.
 
