@@ -16,7 +16,7 @@ class TrackCompletenessAna(AnaBase):
     cumulative length of these gaps relative to the track length.
 
     This is a useful diagnostic tool to evaluate the space-point efficiency
-    on tracks (good standard candal as track should have exactly no gap in
+    on tracks (good standard candle as track should have exactly no gap in
     a perfectly efficient detector).
     """
 
