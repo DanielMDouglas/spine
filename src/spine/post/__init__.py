@@ -80,12 +80,11 @@ ML Predictions → Post-Processing → Physics Objects → Analysis
 **Example Configuration:**
 ```yaml
 post:
-  chain:
-    - name: ParticleBuilder
+    ParticleBuilder:
       track_min_length: 3.0
-    - name: EnergyReconstructor
+    EnergyReconstructor:
       method: 'csda'
-    - name: FlashMatcher
+    FlashMatcher:
       time_window: 10.0
 ```
 
